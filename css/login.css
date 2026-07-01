@@ -1,0 +1,119 @@
+/* Import font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.bg-container {
+    background-image: url('https://images.unsplash.com/photo-1518843875459-f738682238a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* ຮູບໝາກສະຕໍເບີຣີ */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* ສີບົວອ່ອນ Overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 192, 203, 0.3); /* Pink tint */
+    backdrop-filter: brightness(0.9);
+}
+
+/* Card ເຂົ້າສູ່ລະບົບ */
+.login-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(15px);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 380px;
+    z-index: 10;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.text-center { text-align: center; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+
+h2 {
+    color: #be185d; /* Pink 700 */
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+p.subtitle {
+    color: #db2777; /* Pink 600 */
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    opacity: 0.8;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #9d174d; /* Pink 800 */
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 1rem;
+    border: 1px solid #fce7f3; /* Pink 100 */
+    background: rgba(255, 255, 255, 0.5);
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f472b6; /* Pink 400 */
+    box-shadow: 0 0 0 3px rgba(244, 114, 182, 0.3);
+}
+
+.btn-login {
+    width: 100%;
+    background-color: #ec4899; /* Pink 500 */
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 10px 15px -3px rgba(236, 72, 153, 0.3);
+}
+
+.btn-login:hover {
+    background-color: #db2777;
+    transform: scale(1.02);
+}
+
+.footer {
+    margin-top: 2rem;
+    border-top: 1px solid #fce7f3;
+    padding-top: 1rem;
+    font-size: 0.875rem;
+    color: #db2777;
+}
+
+.footer a {
+    color: #9d174d;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
